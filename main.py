@@ -1,41 +1,39 @@
-class Animals:
-    def __init__(self) -> None:
-        pass
+# class va objekt
+class Talaba:
+# classning ichida metodlar 3turga bo'linadi
+# 1-turi STATIC METHOD : self bilan cls bo'lmasa statik bo'ladi
 
-    def ovoz(self, ovoz):
-        return ovoz
-    def taom(self, taom):
-        if taom =="Go'sht":
-            return "Bu hayvon go'sh yeydi"
-        elif taom=="O'simlik":
-            return "Bu hayvon o'txo'r"
-        elif taom=="Baliq":
-            return "Bu hayvon baliq yeydi"
 
-        return "Bu hayvon hozir ro'zada"
-    def harakat(self, harakat):
-        return harakat
-    def yosh(self, yosh):
-        if yosh < 1:
-            return "Bu hayvon hali yosh"
-        elif yosh < 5:
-            return "Bu hayvon o'rta yoshli"
-        return "Bu hayvon katta yoshli"
+    # def school(name, age):
+    #     return name
 
-it=Animals()
-print(it.ovoz("vov-vov"))
-print(it.taom("Go'sht"))
-print(it.harakat("Yuradi"))
-print(it.yosh(3))
+# 2-turi CLASS METHOD ( @classmethod ): self bilan cls bo'lsa class method bo'ladi
 
-kiyik=Animals()
-print(kiyik.ovoz("Maa-maa"))
-print(kiyik.taom("O'simlik"))
-print(kiyik.harakat("yuguradi"))
-print(kiyik.yosh(7))
+    # def matndan(cls, satr):
+    #     ism, ball = satr.split("-")
+    #     return ism, ball
 
-qarga=Animals()
-print(qarga.ovoz("Kra-kra"))
-print(qarga.taom("Baliq"))
-print(qarga.harakat("Uchadi"))
-print(qarga.yosh(5))
+# 3-turi INSTANCE METHOD : self bilan bo'lsa instance method bo'ladi
+
+    # def test(self):
+    #     pass
+
+# ATREIBUTE (xususiyatlar) : classning ichida metodlar bilan birga atributlar ham bo'ladi
+
+       
+ # Instance atributlar : self bilan bo'lsa instance atribut bo'ladi
+    
+    def __init__(self, ism, yosh):
+        self.ism = ism
+        self.yosh = yosh
+    def get_name(self):
+        return self.ism
+
+javlon = Talaba("Javlon", 14)
+print(javlon.get_name())
+jamshid = Talaba("Jamshid", 16)
+print(jamshid.get_name())
+
+# a=Talaba("Ali", 25)
+# print(a.school())
+# print(a.matndan("Ali-90"))
